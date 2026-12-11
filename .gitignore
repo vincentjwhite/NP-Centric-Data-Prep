@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments & package managers
+.venv/
+venv/
+ENV/
+env/
+.conda/
+conda-meta/
+*.egg-info/
+dist/
+build/
+
+# Secrets, credentials, and local config overrides
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Large scientific datasets, dumps, and intermediate/output files
+*.csv
+*.tsv
+*.h5
+*.hdf5
+*.parquet
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.bin
+*.sql.gz
+*.dump
+*.bak
+*.sqlite
+*.db
+
+# Logs and temporary working directories
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# Local notes, exports, and drafts
+*.docx
+*.doc
+*.pdf
+
+# Jupyter / IDE / OS artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+Desktop.ini
